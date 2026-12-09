@@ -1,6 +1,6 @@
 # Law_141627
 # 💫 About Me:
-HImy name is lawrence D. Caguitla And im a Web designer, Vibe Coder, and Photographer
+HI my name is lawrence D. Caguitla And im a Web designer, Vibe Coder, and Photographer
 
 
 # 💻 Tech Stack:
