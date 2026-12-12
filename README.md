@@ -1,6 +1,6 @@
 # Lawrence Caguitla
 # 💫 About Me:
-HI my name is lawrence D. Caguitla And i'm a Web designer, Vibe Coder, and Photographer<br><br>
+HI my name is lawrence D. Caguitla And i'm BSIT Student in Holy Name universityn and i'm a Web designer, Vibe Coder, and Photographer<br><br>
 
 
 # 💻 Tech Stack:
